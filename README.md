@@ -6,7 +6,7 @@ The purpose of this repository is to document my journey in **Data Structures an
 
 ## Language
 
-* Java
+* C++
 
 ## Topics Covered
 
